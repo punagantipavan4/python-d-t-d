@@ -1,0 +1,13 @@
+import pandas as pd 
+df=pd.read_excel(r"C:\Users\punaganti pavan\OneDrive\Desktop\pythonerrors\FUNCTIONS\pandas\data.xlsx")
+print(df.head)
+print(df.tail)
+print(df.shape)
+print(df.columns)
+print(df.info)
+print(df.loc[0:4,"Loan_ID":"ApplicantIncome"])
+print(df.iloc[0:4,0:3])
+print(df.isnull().sum())
+print(df.drop())
+print(df.fillna(0))
+print(df['ApplicantIncome'].astype('float'))
